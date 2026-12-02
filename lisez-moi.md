@@ -19,7 +19,6 @@ Une classe relie le HTML au CSS : `class="carte"` utilise les règles `.carte`. 
 
 ## Limites à connaître
 
-Le site utilise uniquement HTML et CSS, sans bibliothèque, sans JavaScript et sans serveur. Il n'y a volontairement aucun formulaire : le bloc de contact affiche seulement le numéro de téléphone du club. Le téléphone permet de contacter le club et le lien Google Maps ouvre l'itinéraire.
+Le site utilise uniquement HTML et CSS, sans bibliothèque, sans JavaScript et sans serveur. Il n'y a volontairement aucun formulaire : le bloc de contact affiche le numéro de téléphone et l'adresse e-mail du club. Le téléphone et l'e-mail permettent de contacter le club, et le lien Google Maps ouvre l'itinéraire.
 
 Les textes, dates d'actualités, horaires et coordonnées proviennent de la maquette : les faire confirmer par le club avant publication. Le site est enregistré localement, il n'est pas publié sur Internet. Les polices Georgia et Arial sont installées sur la plupart des ordinateurs pour éviter des téléchargements externes.
-

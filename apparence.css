@@ -63,9 +63,9 @@ nav a { color: #47464b; font-size: 12px; }
 /* 4. La barre d'informations remonte légèrement sur le bandeau. */
 .informations { position: relative; margin-top: -32px; padding: 24px; background: white; border: 1px solid #e7e4df; border-radius: 5px; box-shadow: 0 8px 18px #00000015; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
 .informations > div { padding: 8px 14px; border-right: 1px solid #eae6e0; }
-.informations strong, .informations span { display: block; }
+.informations strong, .informations span, .informations a { display: block; }
 .informations strong { font-size: 15px; }
-.informations span, .informations a { font-size: 12px; }
+.informations span, .informations a { font-size: 12px; overflow-wrap: anywhere; }
 .informations .etiquette { font-size: 9px; }
 .informations .offre { background: #fff0e7; border: 0; }
 
@@ -73,6 +73,12 @@ nav a { color: #47464b; font-size: 12px; }
 .grille { display: grid; gap: 24px; }
 .quatre-colonnes { grid-template-columns: repeat(4, 1fr); }
 .trois-colonnes { grid-template-columns: repeat(3, 1fr); }
+
+.nom-membre { color: #20211f; font-size: 16px; font-weight: bold; margin-bottom: 0; }
+.entraineur { margin-top: 24px; }
+.fiche-sport { margin-bottom: 28px; border-left: 5px solid #cba62b; background: #fffdf8; }
+.fiche-sport h3 { font-size: 24px; margin-bottom: 16px; }
+.fiche-sport-texte p:last-child { margin-bottom: 0; }
 .deux-colonnes { grid-template-columns: repeat(2, 1fr); }
 .titre-section { text-align: center; max-width: 670px; margin: 0 auto 42px; }
 .carte { background: white; border: 1px solid #e5e2dd; border-radius: 5px; padding: 24px; }
@@ -103,6 +109,10 @@ time { color: #666; font-size: 11px; }
 .contact aside > .carte { margin-bottom: 24px; }
 label { display: block; font-size: 12px; margin-bottom: 6px; }
 .contact-statique .bouton { margin: 4px 0 10px; }
+.actions-contact { display: flex; flex-wrap: wrap; gap: 10px; margin: 4px 0 6px; }
+.actions-contact .bouton { margin: 0; }
+.bouton-secondaire { background: #f4f1ea; color: #20211f; border-color: #d6cec2; }
+.bouton-secondaire:hover { background: #80543b; color: white; border-color: #80543b; }
 .note { font-size: 12px !important; margin: 14px 0; }
 address { font-style: normal; color: #61605d; font-size: 13px; }
 .localisation { background: #e8e5df; min-height: 200px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 20px; margin: 20px 0 12px; font-size: 12px; }
@@ -145,8 +155,9 @@ details p { margin: 8px 0 0; font-size: 12px !important; }
   .cadre-logo { width: 260px; max-width: 100%; margin: 0 auto; padding: 18px; }
   .informations { padding: 16px; gap: 8px; }
   .informations > div { border: 0; padding: 8px; }
-  .quatre-colonnes, .deux-colonnes { grid-template-columns: 1fr; }
+  .quatre-colonnes, .deux-colonnes, .informations { grid-template-columns: 1fr; }
   .invitation .conteneur { flex-direction: column; text-align: center; }
+  .invitation .actions { justify-content: center; }
   .president .bouton, .contact-statique .bouton { margin-left: 0; }
   .entete .bouton { padding: 10px 12px; }
 }
@@ -154,4 +165,3 @@ details p { margin: 8px 0 0; font-size: 12px !important; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
-
