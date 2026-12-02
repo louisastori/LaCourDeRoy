@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /maquette/
+Disallow: /LaCourDeRoy/maquette/
+
+Sitemap: https://louisastori.github.io/LaCourDeRoy/sitemap.xml

@@ -6,8 +6,9 @@ Double-clique sur [index.html](./index.html) pour ouvrir le site dans ton naviga
 
 - [index.html](./index.html) contient les titres, paragraphes, liens et sections.
 - [apparence.css](./apparence.css) contient les couleurs, les espacements et la mise en page sur ordinateur et téléphone.
-- [images/logo-club.png](./images/logo-club.png) est le logo fourni avec la maquette.
-- Le dossier [maquette](./maquette/) contient les références extraites de l'archive originale.
+- [images/logo-club.png](./images/logo-club.png) est le logo du club (optimisé en PNG 8 bits).
+- [sitemap.xml](./sitemap.xml) et [robots.txt](./robots.txt) aident les moteurs de recherche (Google Search Console) à indexer le site.
+- Le dossier [maquette](./maquette/) contient les références extraites de l'archive originale (ignoré dans [.gitignore](./.gitignore) pour ne pas être publié sur GitHub Pages).
 
 ## Comment modifier le site
 
